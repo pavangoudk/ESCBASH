@@ -1,6 +1,6 @@
 # What is a process
 
-LessonA process is a running program. Every command you type spawns one. Every service on the machine is one. Some are short (`ls` starts, prints, exits, gone), some run for weeks (nginx, sshd, a database).
+A process is a running program. Every command you type spawns one. Every service on the machine is one. Some are short (`ls` starts, prints, exits, gone), some run for weeks (nginx, sshd, a database).
 
 ## Listing processes
 
@@ -53,12 +53,9 @@ When you run a command in ,  is the parent, your command is the child. This matt
 
 
 
-# 
-Finding and stopping processes
+## Finding and stopping processes
 
-Lesson## Finding by name
-
-Two patterns cover most cases.
+Finding by name. Two patterns cover most cases.
 
 The everyday move:
 
@@ -164,11 +161,9 @@ ps -p $(cat /var/run/app.pid)    # inspect the PID stored in a file
 You'll see `$(...)` everywhere. Anywhere a command needs the OUTPUT of another command as an ARGUMENT, this is the pattern.
 
 
+# Background and persistent jobs
 
-# 
-Background and persistent jobs
-
-LessonSometimes you want a command to keep running while you get your shell back. Two mechanisms cover almost every case.
+Sometimes you want a command to keep running while you get your shell back. Two mechanisms cover almost every case.
 
 ## Ampersand: run in the background
 
