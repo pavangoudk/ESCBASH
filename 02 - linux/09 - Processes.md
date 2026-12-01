@@ -232,7 +232,7 @@ For anything more sophisticated (auto-restart, log rotation, startup ordering), 
 
 # Background and persistent jobs
 
-LessonSometimes you want a command to keep running while you get your shell back. Two mechanisms cover almost every case.
+Sometimes you want a command to keep running while you get your shell back. Two mechanisms cover almost every case.
 
 ## Ampersand: run in the background
 
