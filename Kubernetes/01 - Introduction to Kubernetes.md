@@ -31,7 +31,7 @@ None of these are Docker's fault. Docker's job is to run a container, and it doe
 
 # What is Kubernetes
 
-Lesson**Kubernetes is software built to solve exactly the container problems you just saw.** Instead of relying on a single machine with a single pair of hands, it pools many machines together into one group called a cluster, and it runs and manages your containers across that cluster for you.
+**Kubernetes is software built to solve exactly the container problems you just saw.** Instead of relying on a single machine with a single pair of hands, it pools many machines together into one group called a cluster, and it runs and manages your containers across that cluster for you.
 
 The shift is in how you work. With Docker alone you run each container yourself and babysit it. With Kubernetes you describe what you want - "keep five copies of this app running at all times" - and Kubernetes makes that true and keeps it true, on its own, day and night.
 
@@ -49,7 +49,7 @@ Over the rest of this skill you will run real containers on a real Kubernetes cl
 
 # Docker vs Kubernetes
 
-# LessonA question almost everyone asks at this point: if I have Kubernetes, do I still need Docker? Is one replacing the other?
+A question almost everyone asks at this point: if I have Kubernetes, do I still need Docker? Is one replacing the other?
 
 No. They do different jobs, and they work together.
 
