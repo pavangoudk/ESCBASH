@@ -1,6 +1,6 @@
 # The problem with Docker alone
 
-Lesson**Containers are ephemeral.** Ephemeral means short-lived. A container is not a permanent thing. It can go down at any moment, for all sorts of reasons: the app inside it hits a bug and crashes, it runs out of memory, the machine it sits on reboots, or someone stops it by mistake. When the container goes down, the application it was running goes down with it.
+**Containers are ephemeral.** Ephemeral means short-lived. A container is not a permanent thing. It can go down at any moment, for all sorts of reasons: the app inside it hits a bug and crashes, it runs out of memory, the machine it sits on reboots, or someone stops it by mistake. When the container goes down, the application it was running goes down with it.
 
 On your own laptop, with Docker, that is manageable. You notice, you run the container again, life goes on. The trouble is that real systems are not one container on a laptop with you watching. They are many containers that must stay up around the clock, and "just run it again by hand" stops working. Here are four everyday situations where Docker on its own has no answer.
 
@@ -23,9 +23,7 @@ A new version of your app is ready. If you stop the old container and then start
 <img width="373" height="322" alt="image" src="https://github.com/user-attachments/assets/03c835f1-819d-454e-90cf-f729bef869d6" />
 
 
-None of these are Docker's fault. Docker's job is to run a container, and it does that job well. These problems are about running *many* containers *reliably* across *many* machines, and keeping them alive even though each one is ephemeral. That is a different job, and it is exactly the job the next lesson introduces.
-
-← Previous
+None of these are Docker's fault. Docker's job is to run a container, and it does that job well. These problems are about running *many* containers *reliably* across *many* machines, and keeping them alive even though each one is ephemeral. That is a different job, and it is exactly the job the next  introduces.
 
 
 
@@ -35,7 +33,7 @@ None of these are Docker's fault. Docker's job is to run a container, and it doe
 
 The shift is in how you work. With Docker alone you run each container yourself and babysit it. With Kubernetes you describe what you want - "keep five copies of this app running at all times" - and Kubernetes makes that true and keeps it true, on its own, day and night.
 
-Two of its abilities map straight onto the pains from the last lesson:
+Two of its abilities map straight onto the pains from the last :
 
 - **Auto-healing.** Because containers are ephemeral, they die. Kubernetes watches for that and starts a fresh replacement automatically, so the 3am crash fixes itself with no human awake.
 - **Auto-scaling.** When traffic climbs, Kubernetes adds more copies of your app to share the load, and removes them when the rush passes. The "I suddenly need ten copies" scramble becomes the cluster's job.
@@ -44,7 +42,7 @@ It also spreads containers across the machines in the cluster so no single serve
 
 The name is often shortened to **k8s** - a "k", then eight letters, then "s". You will see "Kubernetes" and "k8s" used to mean the same thing everywhere.
 
-Over the rest of this skill you will run real containers on a real Kubernetes cluster and watch it do this managing for you. This lesson is the picture in your head; the hands-on starts soon.
+Over the rest of this skill you will run real containers on a real Kubernetes cluster and watch it do this managing for you. This  is the picture in your head; the hands-on starts soon.
 
 
 # Docker vs Kubernetes
@@ -73,7 +71,7 @@ So the relationship is not "one or the other." You build your image with Docker,
 
 ## Cluster and nodes
 
-# That "fleet of machines" has two names worth learning now, because they come up constantly.
+That "fleet of machines" has two names worth learning now, because they come up constantly.
 
 - A **node** is a single machine Kubernetes can run containers on. It might be a physical server or a virtual machine in the cloud. To Kubernetes, a node is just "a machine with room to run containers."
 - A **cluster** is the whole group of nodes working together under Kubernetes, treated as one big pool of computing power. Instead of thinking "server A, server B, server C," you think "my cluster," and Kubernetes places containers onto whichever node has room.
@@ -94,13 +92,13 @@ Add a node and the cluster gets bigger. Remove one and Kubernetes shifts its wor
 
 ## What Kubernetes gives you that Docker alone cannot
 
-# Once Kubernetes is managing your containers, two big abilities come with it, and both directly answer the problems with Docker alone:
+Once Kubernetes is managing your containers, two big abilities come with it, and both directly answer the problems with Docker alone:
 
 - **Auto-healing.** If a container crashes, Kubernetes notices and starts a fresh one automatically. No human has to wake up at 3am. The system repairs itself.
 - **Auto-scaling.** Kubernetes can add more copies of your app when traffic rises and remove them when it falls, on its own. The "I suddenly need ten copies" scramble becomes something the cluster handles for you.
 
 Docker gives you the container. Kubernetes keeps a whole fleet of them alive, spread out, and the right size for the moment. That is the split, and it is why teams use both.
 
-← Previous
+
 
 
