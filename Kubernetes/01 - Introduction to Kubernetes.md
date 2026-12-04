@@ -20,21 +20,8 @@ Containers use memory and CPU. Pile enough onto a single server and it fills up,
 
 A new version of your app is ready. If you stop the old container and then start the new one, there is a gap where nothing is serving and users see errors. You want the new version rolled out gradually, with the old one still handling requests until the new one is ready.
 
-crashes at 3am
+<img width="373" height="322" alt="image" src="https://github.com/user-attachments/assets/03c835f1-819d-454e-90cf-f729bef869d6" />
 
-Docker alone has no
-auto-restart
-
-users see an error page
-until someone notices
-
-Container running
-
-Container down
-
-App stays down
-
-A human restarts it by hand
 
 None of these are Docker's fault. Docker's job is to run a container, and it does that job well. These problems are about running *many* containers *reliably* across *many* machines, and keeping them alive even though each one is ephemeral. That is a different job, and it is exactly the job the next lesson introduces.
 
